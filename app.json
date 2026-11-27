@@ -1,0 +1,31 @@
+{
+  "id": "globnotes",
+  "recipe": "globnotes-v1",
+  "version": "2.6.1.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-globnotes#readme",
+  "official": "https://github.com/alexindigo/globnotes",
+  "platforms": [
+    "x86_64",
+    "aarch64"
+  ],
+  "category": [
+    "Utilities"
+  ],
+  "languages": {
+    "en-us": {
+      "name": "globnotes",
+      "auth": "globnotes contributors",
+      "descript": "Write and search Markdown notes stored in folders on your NAS.",
+      "important": "Open port 19341 on your NAS and select password protection during setup.",
+      "release_note": "Initial TOS package for globnotes 2.6.1."
+    },
+    "zh-cn": {
+      "name": "globnotes",
+      "auth": "globnotes 贡献者",
+      "descript": "编写、搜索存放在 NAS 文件夹中的 Markdown 笔记。",
+      "important": "打开 NAS 端口 19341，并在首次设置时选择密码保护。",
+      "release_note": "首次发布 globnotes 2.6.1 的 TOS 安装包。"
+    }
+  }
+}
